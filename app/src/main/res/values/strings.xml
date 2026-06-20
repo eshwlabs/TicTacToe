@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Tic-Tac-Toe</string>
+
+    <!-- Menu screen -->
+    <string name="menu_title">Tic-Tac-Toe</string>
+    <string name="menu_subtitle">Classic Board Game</string>
+    <string name="btn_play">Play Game</string>
+    <string name="btn_help">Help</string>
+    <string name="btn_about">About</string>
+
+    <!-- Game screen -->
+    <string name="turn_player">Your turn (X)</string>
+    <string name="turn_ai">Computer\'s turn (O)…</string>
+    <string name="win_player">You win!</string>
+    <string name="win_ai">Computer wins!</string>
+    <string name="draw_game">It\'s a draw!</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_back_menu">Back to Menu</string>
+    <string name="score_format">Wins: %1$d   Losses: %2$d   Draws: %3$d</string>
+
+    <!-- Help screen -->
+    <string name="help_title">How to Play</string>
+    <string name="help_body">
+        Tic-Tac-Toe is played on a 3x3 grid.\n\n
+        1. You are X, the computer is O.\n
+        2. Tap any empty square to place your mark.\n
+        3. The computer will automatically respond after your move.\n
+        4. The first player to get three marks in a row, column, or diagonal wins.\n
+        5. If all nine squares fill with no winner, the game is a draw.\n\n
+        Use the Restart button at any time to clear the board and start a new game.
+    </string>
+
+    <!-- About screen -->
+    <string name="about_title">About This App</string>
+    <string name="about_body">
+        Tic-Tac-Toe (Prototype)\n
+        Version 1.0\n\n
+        Developed as a coursework prototype demonstrating Jackson Structured Programming (JSP)
+        design applied to a simple Android board game.\n\n
+        The app demonstrates: a 3x3 game board data structure, turn-based game logic,
+        win/draw detection, and a basic computer opponent (block-or-random strategy).
+    </string>
+
+</resources>

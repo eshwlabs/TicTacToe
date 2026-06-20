@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/textStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/turn_player"
+        android:textColor="@color/text_primary"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="@string/score_format"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <TableLayout
+        android:id="@+id/gameBoard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TableRow>
+            <Button android:id="@+id/cell0" style="@style/CellButtonStyle" />
+            <Button android:id="@+id/cell1" style="@style/CellButtonStyle" />
+            <Button android:id="@+id/cell2" style="@style/CellButtonStyle" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/cell3" style="@style/CellButtonStyle" />
+            <Button android:id="@+id/cell4" style="@style/CellButtonStyle" />
+            <Button android:id="@+id/cell5" style="@style/CellButtonStyle" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/cell6" style="@style/CellButtonStyle" />
+            <Button android:id="@+id/cell7" style="@style/CellButtonStyle" />
+            <Button android:id="@+id/cell8" style="@style/CellButtonStyle" />
+        </TableRow>
+
+    </TableLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnRestart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:backgroundTint="@color/accent_x"
+            android:text="@string/btn_restart"
+            android:textColor="@color/background" />
+
+        <Button
+            android:id="@+id/btnBackToMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/button_bg"
+            android:text="@string/btn_back_menu"
+            android:textColor="@color/text_primary" />
+
+    </LinearLayout>
+
+</LinearLayout>
